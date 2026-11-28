@@ -1,0 +1,18 @@
+{
+  "_comment": "本文件仅存放 git-mm review 的非人事配置（目标分支、主库 URL）。评审人/合并人不在此配置，统一从 project/module-ownership.md 读取，避免工号变更后两处不同步。按团队实际仓库在此登记；占位示例见 services 内 <repo-a>/<repo-b>。",
+  "default_target_branch": "master",
+  "services": {
+    "<repo-a>": {
+      "target_branch": "master",
+      "upstream_url": "https://<codehub域名>/<组织>/<产品>/<repo-a>.git",
+      "_reviewers_source": "project/module-ownership.md → <repo-a> 行 → 默认审查者列",
+      "_assignees_source": "project/module-ownership.md → <repo-a> 行 → 合并人列"
+    },
+    "<repo-b>": {
+      "target_branch": "<目标共同分支>",
+      "upstream_url": "https://<codehub域名>/<组织>/<产品>/<repo-b>.git",
+      "_reviewers_source": "project/module-ownership.md → <repo-b> 行 → 默认审查者列",
+      "_assignees_source": "project/module-ownership.md → <repo-b> 行 → 合并人列"
+    }
+  }
+}
