@@ -1,0 +1,12 @@
+# 本地工作区配置（每人路径不同，不入版本控制）
+# 位于 docs/ai-collab-playbook/skills/ 下，与 skill 体系同址
+workspace.local.json
+
+# 根目录 Agent skill 挂载点（junction/hardlink 本地生成，clone 后跑一次「初始化协作流程」）
+# DSH 按最近的 .git 祖先定位项目根，挂载必须建在 common-repo 根下
+.dsh/
+.agents/
+.cac/
+
+# IDE
+.idea/
